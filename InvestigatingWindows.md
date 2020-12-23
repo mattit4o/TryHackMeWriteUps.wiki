@@ -5,7 +5,7 @@ This room is a typical example of what an IT person would potentially find when 
 The challenge has a few tasks to see if you can locate how and when the compromise has occurred. 
 You connect to the machine using RDP through the TryHackMe website.
 
-![explorer recent files](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/explorer-recent.PNG)
+![explorer recent files](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/investigatingwindows.PNG)
 
 ***
 ## Initial recon
@@ -14,6 +14,8 @@ When you start the Server there does not appear to be anything initially running
 
 You can get to the cmd.exe prompt.
 You can open Windows Explorer - you can see from the recent files there has been some activity in c:\tmp, c:\inetpub\wwwroot and c:\windows\system32\drivers\etc\hosts
+
+![explorer recent files](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/explorer-recent.PNG)
 
 ## Tasks
 
