@@ -41,7 +41,7 @@ Check Security Event Logs using Event Viewer
 Use Filters to reduce number of events, try filtering for Event id: 4624
 You will see you are the most recent login.  Not much help.  
 
-![event manager](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/adminlogonevent.PNG)
+![event manager](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/adminlogonevent.png)
 
 **#3 When did John log onto the system last?**
    Answer format: MM/DD/YYYY H:MM:SS AM/PM
