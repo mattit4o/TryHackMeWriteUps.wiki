@@ -23,44 +23,79 @@ And Checking Control panel -> System and Security > System (or properties on "Th
 #2 Which user logged in last?
 
 Check Security Event Logs using Event Viewer
-Use Filters to reduce number of events
-
+Use Filters to reduce number of events, try filtering for Event id: 4624
+You will see you are the most recent login.  Not much help.  
 
 #3 When did John log onto the system last?
    Answer format: MM/DD/YYYY H:MM:SS AM/PM
 
+The best way to check this is via cmd prompt - use the net user command. 
+"Net User" will show the local users on the server
+"Net User John" will provide the answer we are looking for.
+
 #4 What IP does the system connect to when it first starts?
+
+Check the event logs again.
+Found answer in registry
 
 
 #5 What two accounts had administrative privileges (other than the Administrator user)?
    Answer format: username1, username2
 
+This can be checked via computer management or cmd prompt.
+
+
+
 #6 Whats the name of the scheduled task that is malicous.
+
+Check Task Scheduler
+
 
 #7 What file was the task trying to run daily?
 
+Actions tab of task
+
 #8 What port did this file listen locally for?
+
+Port is in action tab
 
 #9 When did Jenny last logon?
 
+Use "net user jenny" to find the answer
+
+
 #10 At what date did the compromise take place?
+(typo in the question) 
 Answer format: MM/DD/YYYY
+
 
 
 #11 At what time did Windows first assign special privileges to a new logon?
 Answer format: MM/DD/YYYY HH:MM:SS AM/PM
 
+Check Event logs
+
 #12 What tool was used to get Windows passwords?
+
+Check the text files in the c:\tmp folder one has been renamed (also file is removed eventually by windows defender)
 
 #13 What was the attackers external control and command servers IP?
 
+Check hosts file
+
 #14 What was the extension name of the shell uploaded via the servers website?
+
+Check the files in recent files.
+
 
 #15 What was the last port the attacker opened?
 
+Check firewall rules, protocols and ports tab.
+
+
 #16 Check for DNS poisoning, what site was targeted?
 
-
+Check the hosts file - c:\windows\system32\drivers\etc
 
 
 
