@@ -67,16 +67,22 @@ Found answer in registry
 
 This can be checked via computer management or cmd prompt.
 
+![computer management groups](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/compmanagegroups.PNG)
 
+![net user groups](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/netgroups.PNG)
 
 #6 Whats the name of the scheduled task that is malicous.
 
 Check Task Scheduler
 
+![task scheduler](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/taskscheduler.PNG)
+
 
 #7 What file was the task trying to run daily?
 
 Actions tab of task
+
+![task run](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/taskruns.PNG)
 
 #8 What port did this file listen locally for?
 
