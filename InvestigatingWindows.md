@@ -8,18 +8,23 @@ You connect to the machine using RDP through the TryHackMe website.
 ***
 ## Initial recon
 
-When you start the Server there does not appear to be anything initially running.  However a popup soon appears..
+When you start the Server there does not appear to be anything initially running.  However a popup soon appears.. saying that the .Net Framework 3.5 could not be install.
 
 You can get to the cmd.exe prompt.
+You can open Windows Explorer - you can see from the recent files there has been some activity in c:\tmp, c:\inetpub\wwwroot and c:\windows\system32\drivers\etc\hosts
 
-
-
-
+## Tasks
 
 #1 Whats the version and year of the windows machine?
 
+Running "Ver" at the cmd prompt reports Microsoft Windows [Version 10.0.14393] 
+And Checking Control panel -> System and Security > System (or properties on "This PC")  shows the version of the operating System
 
 #2 Which user logged in last?
+
+Check Security Event Logs using Event Viewer
+Use Filters to reduce number of events
+
 
 #3 When did John log onto the system last?
    Answer format: MM/DD/YYYY H:MM:SS AM/PM
