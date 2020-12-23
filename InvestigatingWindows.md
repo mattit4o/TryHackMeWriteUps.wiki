@@ -101,12 +101,16 @@ Use "net user jenny" to find the answer
 (typo in the question) 
 Answer format: MM/DD/YYYY
 
+Check event Logs for Date of activity
 
+![event date](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/eventdate.PNG)
 
 **#11 At what time did Windows first assign special privileges to a new logon?**
 Answer format: MM/DD/YYYY HH:MM:SS AM/PM
 
 Check Event logs
+
+![special priv event](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/eventspecialpriv.PNG)
 
 **#12 What tool was used to get Windows passwords?**
 
