@@ -5,14 +5,19 @@ This room is a typical example of what an IT person would potentially find when 
 The challenge has a few tasks to see if you can locate how and when the compromise has occurred. 
 You connect to the machine using RDP through the TryHackMe website.
 
-![explorer recent files](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/investigatingwindows.PNG)
+![Try Hack Me Investigating Windows](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/investigatingwindows.PNG)
 
 ***
 ## Initial recon
 
 When you start the Server there does not appear to be anything initially running.  However a popup soon appears.. saying that the .Net Framework 3.5 could not be install.
 
+![dotnet popup](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/dotnetpopup.PNG)
+
 You can get to the cmd.exe prompt.
+
+![command prompt](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/cmd1.PNG)
+
 You can open Windows Explorer - you can see from the recent files there has been some activity in c:\tmp, c:\inetpub\wwwroot and c:\windows\system32\drivers\etc\hosts
 
 ![explorer recent files](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/explorer-recent.PNG)
@@ -22,7 +27,11 @@ You can open Windows Explorer - you can see from the recent files there has been
 #1 Whats the version and year of the windows machine?
 
 Running "Ver" at the cmd prompt reports Microsoft Windows [Version 10.0.14393] 
+![command prompt](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/cmd1.PNG)
+
+
 And Checking Control panel -> System and Security > System (or properties on "This PC")  shows the version of the operating System
+![windows system](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/windowssystem.PNG)
 
 #2 Which user logged in last?
 
