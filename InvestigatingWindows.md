@@ -27,10 +27,12 @@ You can open Windows Explorer - you can see from the recent files there has been
 #1 Whats the version and year of the windows machine?
 
 Running "Ver" at the cmd prompt reports Microsoft Windows [Version 10.0.14393] 
+
 ![command prompt](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/cmd1.PNG)
 
 
 And Checking Control panel -> System and Security > System (or properties on "This PC")  shows the version of the operating System
+
 ![windows system](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/windowssystem.PNG)
 
 #2 Which user logged in last?
@@ -39,12 +41,20 @@ Check Security Event Logs using Event Viewer
 Use Filters to reduce number of events, try filtering for Event id: 4624
 You will see you are the most recent login.  Not much help.  
 
+![event manager](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/adminlogonevent.PNG)
+
 #3 When did John log onto the system last?
    Answer format: MM/DD/YYYY H:MM:SS AM/PM
 
 The best way to check this is via cmd prompt - use the net user command. 
 "Net User" will show the local users on the server
+
+![net user](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/netuser.PNG)
+
 "Net User John" will provide the answer we are looking for.
+
+![net user john](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/netuserjohn.PNG)
+
 
 #4 What IP does the system connect to when it first starts?
 
@@ -76,6 +86,7 @@ Port is in action tab
 
 Use "net user jenny" to find the answer
 
+![net user jenny](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/netuserjenny.PNG)
 
 #10 At what date did the compromise take place?
 (typo in the question) 
