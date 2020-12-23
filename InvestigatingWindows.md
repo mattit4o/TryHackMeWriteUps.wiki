@@ -16,7 +16,7 @@ When you start the Server there does not appear to be anything initially running
 
 You can get to the cmd.exe prompt.
 
-![command prompt](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/cmd1.PNG)
+![command prompt](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/cmd1.png)
 
 You can open Windows Explorer - you can see from the recent files there has been some activity in c:\tmp, c:\inetpub\wwwroot and c:\windows\system32\drivers\etc\hosts
 
@@ -28,7 +28,7 @@ You can open Windows Explorer - you can see from the recent files there has been
 
 Running "Ver" at the cmd prompt reports Microsoft Windows [Version 10.0.14393] 
 
-![command prompt](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/cmd1.PNG)
+![command prompt](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/cmd1.png)
 
 
 And Checking Control panel -> System and Security > System (or properties on "This PC")  shows the version of the operating System
