@@ -33,7 +33,7 @@ Running "Ver" at the cmd prompt reports Microsoft Windows [Version 10.0.14393]
 
 And Checking Control panel -> System and Security > System (or properties on "This PC")  shows the version of the operating System
 
-![windows system](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/windowssystem.PNG)
+![windows system](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/windowssystem.png)
 
 **#2 Which user logged in last?**
 
