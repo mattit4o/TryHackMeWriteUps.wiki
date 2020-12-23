@@ -1,4 +1,6 @@
-# Investigating Windows - A [https://tryhackme.com](https://tryhackme.com) Subscriber room
+# Investigating Windows
+
+A [https://tryhackme.com](https://tryhackme.com) Subscriber room
 
 This room is a typical example of what an IT person would potentially find when they find a server that has been attacked.
 
