@@ -46,6 +46,8 @@ You will see you are the most recent login.  Not much help.
 **#3 When did John log onto the system last?**
    Answer format: MM/DD/YYYY H:MM:SS AM/PM
 
+![john logon](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/eventjohnlogon.PNG)
+
 The best way to check this is via cmd prompt - use the net user command. 
 "Net User" will show the local users on the server
 
@@ -61,6 +63,7 @@ The best way to check this is via cmd prompt - use the net user command.
 Check the event logs again.
 Found answer in registry
 
+![regedit](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/windowsinvestigations/regedit.PNG)
 
 **#5 What two accounts had administrative privileges (other than the Administrator user)?**
    Answer format: username1, username2
