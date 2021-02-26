@@ -1,5 +1,7 @@
 # THM Investigating Windows 3.0
  
+https://tryhackme.com/room/investigatingwindows3
+
 This is the 3rd room out of the investigating windows series, and I found it most challenging.  I learned more about Yara and MITRE.  It took me the longest out of the rooms in the series and had to ask for a little help from the forums/discord.
 Initial Recon
 When I first connected to the desktop of the machine it initially, you can see a couple of items on the desktop – a process monitor logfile and autoruns logfile.  
