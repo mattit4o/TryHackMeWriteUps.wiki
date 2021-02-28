@@ -141,8 +141,10 @@ This was in the 2nd decode text
  
 ### #16 This is the default communication profile the agent used to connect to the attack machine. What attack framework was used? What is the name of the variable? (answer, answer)
 
------????-----, ------
-Powershell Empire or Emyre, rjmeek or $?????
+The question is a bit ambiguous.  Getting the order right is half the battle.
+
+The Default communication profile is the variable used - Check the Listeners 101 section on the Quickstart page of the github for the C2 Attack framework.   
+The Attack framework name found on the Github.
 
 ### #17 What other file paths are you likely to find in the logs? (answer, answer)
 A google of the information you found in #15 (#16) should show some examples of other paths.  These are also in the Application and Services log files.
@@ -202,6 +204,7 @@ Look on the Mitre page for the Modules and Techniques used.
 ### #30 What is the MITRE ID for this technique?
 See #29 and match the ID on Mitre page.
 
+Credits - Blue Teaming is about sharing knowledge.  I had help from several members of the forum and discord so am not taking all the credit.
 
 
 
