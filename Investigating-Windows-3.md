@@ -190,8 +190,9 @@ If you look in process monitor around the same time the Event type is listed
 
 ### #27 What is the full registry path that was queried by the attacker to get information about the victim?
 
-I think this is windows defender key but cannot match currently
-????
+Open the Process Monitor Log and look at processes after 5:07 with operation is RegQueryValue
+
+![Try Hack Me Investigating Windows 3.0](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/thminvestigatingwindows3/thminvestigatingwindows3-30.png) 
 
 ### #28 What is the name of the last module within this event which had a successful result?
 Right click the attack process for powershell and view the process tab, in stack section - the last in the list <*******>
