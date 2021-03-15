@@ -42,22 +42,43 @@ Setting up proxy chain:
 
 To be able to scan a device using nmap you need to use dynamic chains.
 
-`SSH -i id_rsa -D 1337 <user>@<machin ip>`
+`SSH -i id_rsa -D 1337 <user>@<machine ip>`
 
 Also you need to edit using nano the `nano /etc/proxychains.conf` and comment out sock4 entry.
 Add the socks5 proxy:
 `sock5    127.0.0.1  1337`
 
+use `proxychains nmap -sT 127.0.0.1` to scan remote machine
 
+This will show two ports are open.
+Stop the current `ssh` using `ctrl+c`
 
+Then single port local forward
 
-then single port local forward
+`ssh -i id_rsa -L 8080:127.0.0.1:<remote port> <user>@<machine ip>`
+
+You can then view the page using a browser by visiting `http://127.0.0.1:8080`
+
 
 ## Task 5 - Web Exploitation
 
 run nmap --script scan or another scan to find the CMS system and any vulnerable plug ins
 
-Bit of googling to check CVE numbers for the plugins and downloading rb files and updating Metasploit to test POC proof of concept
+`nmap -p 8080 --script http-wordpress* 127.0.0.1  -vv`
+
+The hint - search-limit=1500 did not help.
+
+This seemed to take a while so I ran `wpscan -u http://127.0.0.1:8080`
+
+I checked Exploit-db and found nothing initially.
+After a bit of googling to check CVE numbers for the plugins and downloading rb files and updating Metasploit to test POC proof of concept
+
+https://packetstormsecurity.com/files/160621/WordPress-Duplicator-1.3.26-Directory-Traversal-File-Read.html
+Adding this to metasploit was a bit of a mission - my attack machine was unable to load the file and I ended up copying it to /opt/metasploit/modules/aut
+
+https://github.com/mansoorr123/wp-file-manager-CVE-2020-25213 
+
+
 
 ## Task 6 - Privilege Escalation
 
