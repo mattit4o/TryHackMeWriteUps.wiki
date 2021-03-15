@@ -102,53 +102,86 @@ Once connected using Metasploit, locating files via Basic Linux Enumeration.
 Ok basic rule for Linux Enumeration - check the files you can see!  
 
 `-rw-r--r-- 1 cth  cth   220 Apr  4  2018 .bash_logout`
+
 `-rw-r--r-- 1 cth  cth  3771 Apr  4  2018 .bashrc`
+
 `drwx------ 2 cth  cth  4096 Dec 29 10:47 .cache`
+
 `drwx------ 3 cth  cth  4096 Dec 29 10:47 .gnupg`
+
 `-rw-r--r-- 1 cth  cth   807 Apr  4  2018 .profile`
+
 `-rw-r--r-- 1 cth  cth     0 Dec  4 11:38 .sudo_as_admin_successful`
+
 `-rw-rw-r-- 1 cth  cth    38 Dec 28 16:53 user.txt`
+
 `-rw------- 1 cth  cth  2414 Jan 18 13:53 .viminfo`
+
 
 I missed one file and then went off looking for the website and cms configuration files.  
 
 I found /etc/wordpress/ had a few interesting configuration files but a bit of a red herring.
 
 `config-127.0.0.1.php  config-localhost.php  htaccess`
+
 `cth@badbyte:/etc/wordpress$ cat config-localhost.php `
+
 `<?php`
+
 `define('DB_NAME', 'wordpress');`
+
 `define('DB_USER', 'wordpress');`
+
 `define('DB_PASSWORD', '@n0therp@ssw0rd');`
+
 `define('DB_HOST', 'localhost');`
+
 `define('DB_COLLATE', 'utf8_general_ci');`
+
 `define('WP_CONTENT_DIR', '/usr/share/wordpress/wp-content');`
+
 `?>`
+
 
 I went back to the original folder and check the hidden files again.
 
 The .viminfo provided:
 
 `# File marks:`
+
 `'0  31  0  /var/log/bash.log`
+
 `|4,48,31,0,1610977989,"/var/log/bash.log"`
 
+
 `# Jumplist (newest first):`
+
 `-'  31  0  /var/log/bash.log`
+
 `|4,39,31,0,1610977989,"/var/log/bash.log"`
+
 `-'  1  0  /var/log/bash.log`
+
 `|4,39,1,0,1610977905,"/var/log/bash.log"`
 
 `# History of marks within files (newest to oldest):`
 
 `> /var/log/bash.log`
+
 	`*	1610977988	0`
+
 	`"	31	0`
+
 	`.	31	0`
+
 	`+	37	0`
+
 	`+	31	0`
+
 	`+	37	0`
+
 	`+	31	0`
+
 
 
 Checking the log found, provided the results I was looking for
@@ -158,6 +191,7 @@ Checking the log found, provided the results I was looking for
 `Command 'sdou' not found, did you mean:`
 
   `command 'sdoc' from deb ruby-sdoc`
+
   `command 'sdop' from deb sdop`
 
 `Try: sudo apt install <deb name>`
