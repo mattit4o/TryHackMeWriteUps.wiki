@@ -22,10 +22,34 @@ Once you have the ports you can then use `nmap -A -p port1, port2, port3 <machin
 
 John the ripper
 
+Connect to the 2nd service you found via normal method using `anonymous` and you can download the id_rsa file you need for the next part
+There is also a note from the user which provides the username.
+
+using ssh2john to extract the private key hash and then you can use rockyou.txt to crack the RSA private key password.
+
 ## Task 4 - Port Forwarding
 
-SSH using -i id_rsa and create proxy
-Dynamic port forwarding and proxychains
+Now you have the private key you can can connect via ssh
+Don't forget to apply permission to the file `chmod 600 id_rsa`
+
+`ssh -i id_rsa <user>@<machine ip>`
+
+When you connect you will see there is not much you can do as the user has a restricted set of commands they can run.
+
+The task information advises there are some locally hosted websites which you can access.
+
+Setting up proxy chain:
+
+To be able to scan a device using nmap you need to use dynamic chains.
+
+`SSH -i id_rsa -D 1337 <user>@<machin ip>`
+
+Also you need to edit using nano the `nano /etc/proxychains.conf` and comment out sock4 entry.
+Add the socks5 proxy:
+`sock5    127.0.0.1  1337`
+
+
+
 
 then single port local forward
 
