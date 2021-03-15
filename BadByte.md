@@ -22,9 +22,7 @@ Once you have the ports you can then use `nmap -A -p port1, port2, port3 <machin
 
 ## Task 3 - Foothold
 
-John the ripper
 ![Try Hack Me BadByte Task2 Nmap](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/thmbadbyte/johnripp.png)
-
 
 Connect to the 2nd service you found via normal method using `anonymous` and you can download the id_rsa file you need for the next part
 There is also a note from the user which provides the username.
@@ -32,6 +30,7 @@ There is also a note from the user which provides the username.
 using ssh2john to extract the private key hash and then you can use rockyou.txt to crack the RSA private key password.
 
 ## Task 4 - Port Forwarding
+
 ![Try Hack Me BadByte Task2 Nmap](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/thmbadbyte/topsecret.png)
 
 ![Try Hack Me BadByte Task2 Nmap](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/thmbadbyte/ssh-local1.png)
@@ -102,14 +101,14 @@ With a bit more time spent saving to the correct Metasploit module folder - `/op
 Once connected using Metasploit, locating files via Basic Linux Enumeration.  
 Ok basic rule for Linux Enumeration - check the files you can see!  
 
--rw-r--r-- 1 cth  cth   220 Apr  4  2018 .bash_logout
--rw-r--r-- 1 cth  cth  3771 Apr  4  2018 .bashrc
-drwx------ 2 cth  cth  4096 Dec 29 10:47 .cache
-drwx------ 3 cth  cth  4096 Dec 29 10:47 .gnupg
--rw-r--r-- 1 cth  cth   807 Apr  4  2018 .profile
--rw-r--r-- 1 cth  cth     0 Dec  4 11:38 .sudo_as_admin_successful
--rw-rw-r-- 1 cth  cth    38 Dec 28 16:53 user.txt
--rw------- 1 cth  cth  2414 Jan 18 13:53 .viminfo
+`-rw-r--r-- 1 cth  cth   220 Apr  4  2018 .bash_logout`
+`-rw-r--r-- 1 cth  cth  3771 Apr  4  2018 .bashrc`
+`drwx------ 2 cth  cth  4096 Dec 29 10:47 .cache`
+`drwx------ 3 cth  cth  4096 Dec 29 10:47 .gnupg`
+`-rw-r--r-- 1 cth  cth   807 Apr  4  2018 .profile`
+`-rw-r--r-- 1 cth  cth     0 Dec  4 11:38 .sudo_as_admin_successful`
+`-rw-rw-r-- 1 cth  cth    38 Dec 28 16:53 user.txt`
+`-rw------- 1 cth  cth  2414 Jan 18 13:53 .viminfo`
 
 I missed one file and then went off looking for the website and cms configuration files.  
 
@@ -164,22 +163,39 @@ Checking the log found, provided the results I was looking for
 `Try: sudo apt install <deb name>`
 
 `cth@badbyte:~$ #################`
+
 `G00dP@: command not found`
+
 `cth@badbyte:~$ ^C`
+
 `cth@badbyte:~$ passwd`
+
 `Changing password for cth.`
+
 `(current) UNIX password: `
+
 `Enter new UNIX password: `
+
 `Retype new UNIX password: `
+
 `passwd: password updated successfully`
+
 `cth@badbyte:~$ ls -l`
+
 `total 4`
+
 `-rw-rw-r-- 1 cth cth 38 Dec 28 16:53 user.txt`
+
 `cth@badbyte:~$ id`
+
 `uid=1000(cth) gid=1000(cth) groups=1000(cth),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),108(lxd)`
+
 `cth@badbyte:~$ echo "Hello World"`
+
 `Hello World`
+
 `cth@badbyte:~$ locate script`
+
 
 And guessing what the user has changed their password to was mentioned in the original task information.
 For example they may change it from "Goodpassword2019" to "Goodpassword2020" or from "Autmun20!" to "Spring20!"
