@@ -10,6 +10,8 @@ Standard deployment - also time to start your attack box.
 
 ## Task2 - Reconnaissance
 
+![Try Hack Me BadByte Task2 Nmap](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/thmbadbyte/nmapeye.png)
+
 Nmap of the machine.  
 
 Most of us will use our standard nmap options - I use `-sC` and `-sV` normally.  This is a little reminder that there are lots of options and you have to use a couple to progress.
@@ -21,6 +23,8 @@ Once you have the ports you can then use `nmap -A -p port1, port2, port3 <machin
 ## Task 3 - Foothold
 
 John the ripper
+![Try Hack Me BadByte Task2 Nmap](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/thmbadbyte/johnripp.png)
+
 
 Connect to the 2nd service you found via normal method using `anonymous` and you can download the id_rsa file you need for the next part
 There is also a note from the user which provides the username.
@@ -28,6 +32,9 @@ There is also a note from the user which provides the username.
 using ssh2john to extract the private key hash and then you can use rockyou.txt to crack the RSA private key password.
 
 ## Task 4 - Port Forwarding
+![Try Hack Me BadByte Task2 Nmap](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/thmbadbyte/topsecret.png)
+
+![Try Hack Me BadByte Task2 Nmap](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/thmbadbyte/ssh-local1.png)
 
 Now you have the private key you can can connect via ssh
 Don't forget to apply permission to the file `chmod 600 id_rsa`
@@ -62,6 +69,8 @@ You can then view the page using a browser by visiting `http://127.0.0.1:8080`
 
 ## Task 5 - Web Exploitation
 
+![Try Hack Me BadByte Task2 Nmap](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/thmbadbyte/cmss.png)
+
 run nmap --script scan or another scan to find the CMS system and any vulnerable plug ins
 
 `nmap -p 8080 --script http-wordpress* 127.0.0.1  -vv`
@@ -87,6 +96,8 @@ Instead I used Metasploit and [CVE](https://vulners.com/packetstorm/PACKETSTORM:
 With a bit more time spent saving to the correct Metasploit module folder - `/opt/metasploit-framework-5101/modules/exploit/remote/http` I was able to get the connection
 
 ## Task 6 - Privilege Escalation
+
+![Try Hack Me BadByte Task2 Nmap](https://github.com/mattit4o/TryHackMeWriteUps/blob/main/thmbadbyte/privesc.png)
 
 Once connected using Metasploit, locating files via Basic Linux Enumeration.  
 Ok basic rule for Linux Enumeration - check the files you can see!  
