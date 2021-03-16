@@ -4,7 +4,7 @@
 
 [Great Cyber Training at TryHackMe](tryhackme.com)
 
-## CTF Rooms
+## Rooms
 
 [Investigating Windows](https://github.com/mattit4o/TryHackMeWriteUps/wiki/InvestigatingWindows)
 
