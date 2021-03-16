@@ -1,10 +1,10 @@
-Welcome to the TryHackMeWriteUps wiki!
+# Welcome to the TryHackMeWriteUps wiki!
 
-Write ups for TryHackMe Rooms - Learning
+## Write ups for TryHackMe Rooms - Learning
 
-tryhackme.com
+[Great Cyber Training at TryHackMe](tryhackme.com)
 
-CTF Rooms
+## CTF Rooms
 
 [Investigating Windows](https://github.com/mattit4o/TryHackMeWriteUps/wiki/InvestigatingWindows)
 
