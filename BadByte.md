@@ -1,6 +1,6 @@
 # TryHackMe room BadByte writeup
 
-This is a free walkthrough room by electronforce and Raccoonijna 
+This is a free walkthrough room by electronforce and Raccoonijna on [Tryhackme.com](Tryhackme.com)
 
 You have to Infiltrate BadByte and help us to take over root, each task teaches you a little more.  Some really good and hard tasks to get you thinking.
 
@@ -235,6 +235,7 @@ And guessing what the user has changed their password to was mentioned in the or
 For example they may change it from "Goodpassword2019" to "Goodpassword2020" or from "Autmun20!" to "Spring20!"
 
 I guessed correctly and was able to ssh into the machine as the user.
+
 From here I could see the user could su as root.
 
 Once you have it then the flag is yours
