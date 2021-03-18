@@ -1,6 +1,6 @@
 # TryHackMe room BadByte writeup
 
-This is a free walkthrough room by electronforce and Raccoonijna on [Tryhackme.com](Tryhackme.com)
+[Badbyte](https://tryhackme.com/room/badbyte) is a free walkthrough room by electronforce and Raccoonijna on [Tryhackme.com](Tryhackme.com)
 
 You have to Infiltrate BadByte and help us to take over root, each task teaches you a little more.  Some really good and hard tasks to get you thinking.
 
