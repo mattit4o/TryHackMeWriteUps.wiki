@@ -82,7 +82,7 @@ I checked Exploit-db and found nothing initially.
 After a bit of googling to check CVE numbers for the plugins and downloading rb files and updating Metasploit to test POC proof of concept
 
 [First CVE](https://packetstormsecurity.com/files/160621/WordPress-Duplicator-1.3.26-Directory-Traversal-File-Read.html)
-Adding this to Metasploit was a bit of a mission - my attack machine was unable to load the file from the .msf4/modules/auxiliary folder so  I ended up copying it to /opt/metasploit-framework-5101/modules/auxiliary and then had some errors.  
+Adding this to Metasploit was a bit of a mission - my attack machine was unable to load the file from the `.msf4/modules/auxiliary` folder so  I ended up copying it to `/opt/metasploit-framework-5101/modules/auxiliary` and then had some errors.  
 
 similar to: `must be lowercase alphanumeric snake case (Msf::ModuleLoadError)`
 After a bit of googling, I discovered there was a `-` instead of `_`
